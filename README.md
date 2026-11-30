@@ -4,6 +4,8 @@ Comentários sobre a plataforma _Zeus 360 Chef_.
 
 Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que tenho alguns comentários úteis de UI/UX.
 
+Seria interessante passar alguns dias em restaurantes com a plataforma, para ver como é o dia a dia de uso da plataforma.
+
 ## Índice
 
 - [Zeus 360 Chef - Comentários](#zeus-360-chef---comentários)
@@ -29,6 +31,18 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Uma "Central de Comando" é algo interessante como dashboard.
   - Um amigo meu, que desenvolve uma plataforma internamente para um setor de vendas (à la [Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer)) me disse que esse painel é muito útil para motivar a equipe, e possui animações referentes a metas. Abaixo, um exemplo da nossa plataforma, que é na verdade bastante simplório, precisando de muitas melhorias.
     ![Central de Comando](./screenshots/ui_ux/central_de_comando.png)
+- A URL está com os caminhos em inglês.
+- Poderíamos também melhorar as pré-visualizações OG.
+- Há opções de cardápio em inglês.
+- Seria interessante ter opções de traduzir a plataforma para inglês e espanhol, especialmente pois há imigrantes latinos que podem acabar usando a plataforma.
+- A tela de login possui subtítulo em inglês.
+- O título da aba está fixo como "Zeus 360 Chef — KDS". Como o espaço horizontal de abas é limitado, eu sugiro que este formato é mais útil na verdade: "_página_ - Zeus 360 Chef".
+- O layout do cabeçalho da página de "Canais" é o único com design diferente.
+- O ícone da página de pedidos é uma "casa".
+- Não sei quais são os jargões de administração de cozinha, mas eu preferiria chamar "KDS" de "Cozinha" simplesmente.
+  - E talvez seja melhor mover o cadastro de recursos da cozinha (e.g. facas, pratos, etc.) nessa área.
+- Assim como selecionamos negócios, talvez tenhamos que selecionar a sede em questão. Caso contrário, não fica claro como lidar com a equipe por exemplo, já que isso é determinado por estabelecimento físico.
+  - Com localização especificada, é possível trabalhar com os dados disponíveis no Google Maps por exemplo, o que pode ajudar a monitorar a atividade na região.
 
 ### 1.1. Barra de Navegação
 
@@ -45,6 +59,7 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Desabilitar scroll para baixo e para cima na página depois de scroll máximo na aba de navegação.
 - O cardápio não mereceria uma página própria? Com o sistema de famílias e colapso de famílias, uma página a mais seria mais utilidade sem muito acúmulo na barra de navegação.
   - Parece-me estranha a miscelânea de itens dentro da página de cadastros, muita diversidade para uma mesma página.
+- Quando a página é atualizada, a aba não entra focada na página atual.
 
 ### 1.2. Notificações
 
@@ -63,7 +78,8 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 ### 2.1. Equipe
 
 - Dentro de um restaurante, gerenciar a equipe é um dos maiores desafios, creio. Nesse sentido, eu proporia pelo menos uma página separada, no mínimo para se administrar os turnos de cada pessoa.
-  - Com uma boa diagramação aqui, a IA também poderia ter mais informações para administrar o negócio.
+  - Com uma boa diagramação aqui, a IA também poderia ter mais informações para administrar o negócio. Uma página de fluxograma ajudaria bastante.
+  - Há páginas de equipe na verdade, mas elas acho que merecem páginas separadas.
 
 ### 2.2. Estoque
 
@@ -97,6 +113,8 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Seria provavelmente essencial ter-se uma página para especificações adicionais de segurança para a IA, seja por texto ou fluxograma.
 - Habilitar "Markdown" nos campos descritivos e de mensagem de IA.
 - O painel de pedidos me parece ser uma funcionalidade em tempo real que poderia ser monitorada constantemente pela IA, com notificações ao gerente.
+- Adicionar data de envio de mensagem nas conversas com a VeRi.
+- Não sei até que ponto vocês gostariam de integrar o WhatsApp, mas posso ajudar com a experiência que tive com a GerentIA.
 
 ## 4. Erros
 
