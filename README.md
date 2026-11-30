@@ -1,6 +1,25 @@
-# Zeus 360 Chef Comments
+# Zeus 360 Chef - Comentários
+
+Comentários sobre a plataforma _Zeus 360 Chef_.
 
 Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que tenho alguns comentários úteis de UI/UX.
+
+## Índice
+
+- [Zeus 360 Chef - Comentários](#zeus-360-chef---comentários)
+  - [Índice](#índice)
+  - [1. UI/UX](#1-uiux)
+    - [1.1. Barra de Navegação](#11-barra-de-navegação)
+    - [1.2. Notificações](#12-notificações)
+    - [1.3. Tutoriais e Documentação](#13-tutoriais-e-documentação)
+  - [2. Funcionalidades](#2-funcionalidades)
+    - [2.1. Equipe](#21-equipe)
+    - [2.2. Estoque](#22-estoque)
+    - [2.3. Canais](#23-canais)
+    - [2.4. Permissões](#24-permissões)
+  - [3. IA](#3-ia)
+  - [4. Erros](#4-erros)
+  - [5. Referências](#5-referências)
 
 ## 1. UI/UX
 
