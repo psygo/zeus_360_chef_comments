@@ -4,11 +4,19 @@ Comentários sobre a plataforma _Zeus 360 Chef_.
 
 Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que tenho alguns comentários úteis de UI/UX.
 
-Seria interessante passar alguns dias em restaurantes com a plataforma, para ver como é o dia a dia de uso da plataforma.
+## Resumo
+
+A plataforma é bem mais completa do que parece à primeira vista: a página "Hoje", o catálogo de relatórios e as respostas da VeRi são pontos fortes. As duas melhorias que eu priorizaria:
+
+1. **Navegação e simplicidade.** Funcionalidades provavelmente recorrentes ficaram escondidas em submenus, como Equipe e Cardápio dentro de Cadastros, enquanto a barra lateral tem 20 itens e, numa tela de notebook, os últimos ficam fora da vista. Agrupar as páginas em famílias colapsáveis e mostrar só os módulos que cada loja usa simplificaria bastante. Na mesma linha, termos internos (chaves de configuração, IDs, códigos em inglês) deveriam ficar fora da vista de quem usa.
+2. **Personalização da VeRi.** As configurações da IA estão espalhadas entre "Inteligência artificial", "Sistema → VeRi e IA" e "Autorizações do assistente". Eu juntaria tudo numa página da VeRi, com um editor em fluxograma (um para atendimento, outro para administração) e regras de segurança.
+
+Como próximo passo, seria valioso passar alguns dias em restaurantes acompanhando o uso real, por exemplo num horário de pico, para ver quais telas a cozinha, o salão e a gerência realmente usam.
 
 ## Índice
 
 - [Zeus 360 Chef - Comentários](#zeus-360-chef---comentários)
+  - [Resumo](#resumo)
   - [Índice](#índice)
   - [1. UI/UX](#1-uiux)
     - [1.1. Barra de Navegação](#11-barra-de-navegação)
@@ -48,7 +56,7 @@ Seria interessante passar alguns dias em restaurantes com a plataforma, para ver
 
 - Para enfatizar a marca, eu deixaria o logo e nome da plataforma fixos no topo esquerdo, a rolagem seria no resto dos itens.
 - Para ajudar o usuário a se achar na listagem de menus, seria interessante criar "famílias de abas".
-  - A família da GerentIA poderia ter uma indentação também.
+  - A família páginas agrupadas da GerentIA poderia ter uma indentação também.
     ![Família de Abas](./screenshots/ui_ux/familias_de_abas.png)
   - Seria bacana também habilitar uma maneira de o usuário poder ordenar as abas e colapsar as famílias.
 - Quando colapsados, a sombra no item ativo não possui folga (_padding_).
