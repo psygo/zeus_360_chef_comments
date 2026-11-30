@@ -27,7 +27,7 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Adicionar um tema escuro se possível.
   - Opções de personalização de tema seriam legais também.
 - Uma "Central de Comando" é algo interessante como dashboard.
-  - Um amigo meu, que desenvolve uma plataforma internamente para um setor de vendas (à la [Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer)) me disse que esse painel é muito útil para motivar a equipe, e possui animações referentes a metas.
+  - Um amigo meu, que desenvolve uma plataforma internamente para um setor de vendas (à la [Forward Deployed Engineer](https://en.wikipedia.org/wiki/Forward_deployed_engineer)) me disse que esse painel é muito útil para motivar a equipe, e possui animações referentes a metas. Abaixo, um exemplo da nossa plataforma, que é na verdade bastante simplório, precisando de muitas melhorias.
     ![Central de Comando](./screenshots/ui_ux/central_de_comando.png)
 
 ### 1.1. Barra de Navegação
@@ -43,6 +43,8 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
   - Creio que a IA possa também fazer essa função, mas algo mais determinístico seria bom ter também.
 - Um "slider" para o container de navegação também seria uma melhoria.
 - Desabilitar scroll para baixo e para cima na página depois de scroll máximo na aba de navegação.
+- O cardápio não mereceria uma página própria? Com o sistema de famílias e colapso de famílias, uma página a mais seria mais utilidade sem muito acúmulo na barra de navegação.
+  - Parece-me estranha a miscelânea de itens dentro da página de cadastros, muita diversidade para uma mesma página.
 
 ### 1.2. Notificações
 
@@ -84,6 +86,7 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Tanto a [Blip](https://blip.ai) quanto a [Octadesk](https://octadesk.com) oferecem maneiras de se personalizar a IA.
   - Uma das mais agradáveis é a de fluxograma.
     ![Fluxograma de Personalização de IA](./screenshots/ia/fluxograma.png)
+  - O foco tanto da Blip quanto da Octadesk é o atendimento ao cliente final, o que é parte do Zeus 360 Chef. Mas, já que o foco do Z3C é muito mais administrativo, poderíamos ter dois fluxogramas, um para atendimento e outro para administração.
 - Curioso esse nome _VeRi_, não me parece claro o motivo das maiúsculas. Mas pode ser que seja claro para quem está na área.
 - A IA deu um relatório interessante quando perguntada sobre a saúde do estoque, mas não o fez com links para as páginas respectivas, o que teria sido extremamente mais prático.
 - É possível criar novas conversas com a IA, mas onde posso ver o histórico e as conversas anteriores?
@@ -91,6 +94,9 @@ Construí algo bastante similar com a [GerentIA](https://gerent.app), acho que t
 - Creio que faria mais sentido ter as configurações "VeRi e IA" na própria página de "Inteligência artificial".
   - Por que esse sistema de capitalização para títulos na plataforma? Não seria melhor "Inteligência Artificial"?
   - Além disso, não seria melhor simplesmente chamar essa página de "VeRi" para afirmar mais a marca? Ou "Veri (IA)"?
+- Seria provavelmente essencial ter-se uma página para especificações adicionais de segurança para a IA, seja por texto ou fluxograma.
+- Habilitar "Markdown" nos campos descritivos e de mensagem de IA.
+- O painel de pedidos me parece ser uma funcionalidade em tempo real que poderia ser monitorada constantemente pela IA, com notificações ao gerente.
 
 ## 4. Erros
 
