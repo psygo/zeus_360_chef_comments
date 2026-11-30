@@ -57,7 +57,7 @@ Como próximo passo, seria valioso passar alguns dias em restaurantes acompanhan
 - Para enfatizar a marca, eu deixaria o logo e nome da plataforma fixos no topo esquerdo, a rolagem seria no resto dos itens.
 - Para ajudar o usuário a se achar na listagem de menus, seria interessante criar "famílias de abas".
   - A família páginas agrupadas da GerentIA poderia ter uma indentação também.
-    <img src="./screenshots/ui_ux/familias_de_abas.png" alt="Família de Abas" width="200">
+    <br><img src="./screenshots/ui_ux/familias_de_abas.png" alt="Família de Abas" width="200">
   - Seria bacana também habilitar uma maneira de o usuário poder ordenar as abas e colapsar as famílias.
 - Quando colapsados, a sombra no item ativo não possui folga (_padding_).
 - Uma barra de pesquisa no topo esquerdo, que seja capaz de pesquisar por todos os elementos de UI seria muito útil.
